@@ -3,3 +3,7 @@ allowBuilds:
 onlyBuiltDependencies:
   - esbuild
   - lightningcss
+
+overrides:
+  cross-spawn@6: "^6.0.10"
+  shell-quote@1: "^1.11.0"
